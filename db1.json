@@ -1,0 +1,64 @@
+{
+    "mockVideos" : [
+  {
+    "id": 1,
+    "title": "Introduction to React Hooks",
+    "description": "Learn the fundamentals of React Hooks including useState, useEffect, and custom hooks.",
+    "google_drive_file_id": "1RkLEin5fS-fZvc3U2yiviFOwpo9pE5Lx",
+    "duration": "45:20",
+    "instructor": "Dr. Sarah Johnson",
+    "views": 1234,
+    "level": "Beginner"
+  },
+  {
+    "id": 2,
+    "title": "Advanced JavaScript Concepts",
+    "description": "Deep dive into closures, prototypes, async/await, and advanced JS patterns.",
+    "google_drive_file_id": "2yDqRMNPKi6_Ym9Eh_fMvZR6f-r7Kj6Wj",
+    "duration": "58:15",
+    "instructor": "Prof. Michael Chen",
+    "views": 2341,
+    "level": "Advanced"
+  },
+  {
+    "id": 3,
+    "title": "CSS Grid & Flexbox Masterclass",
+    "description": "Master modern CSS layouts with comprehensive Grid and Flexbox examples.",
+    "google_drive_file_id": "3zErTQNULj7_Zm10Gi_hNwZS7g-s8Lk7X",
+    "duration": "62:30",
+    "instructor": "Emma Rodriguez",
+    "views": 3456,
+    "level": "Intermediate"
+  },
+  {
+    "id": 4,
+    "title": "Node.js Backend Development",
+    "description": "Build scalable backend services with Express, MongoDB, and authentication.",
+    "google_drive_file_id": "4aFsBUVMk8_Zm11Hj_iOxAT8h-t9Lm8Y",
+    "duration": "75:45",
+    "instructor": "Alex Thompson",
+    "views": 4567,
+    "level": "Intermediate"
+  },
+  {
+    "id": 5,
+    "title": "Python for Data Science",
+    "description": "Learn Python fundamentals and essential libraries for data analysis.",
+    "google_drive_file_id": "5bGtCVWNl9_Zn22Ik_jPyBU9i-u0Mn9Z",
+    "duration": "82:10",
+    "instructor": "Dr. Emily Watson",
+    "views": 5678,
+    "level": "Beginner"
+  },
+  {
+    "id": 6,
+    "title": "TypeScript Fundamentals",
+    "description": "Get started with TypeScript and learn how to add types to your JavaScript.",
+    "google_drive_file_id": "6cHdDWXOm0_Ao33Jk_jQzCV0j-v1Nn0A",
+    "duration": "52:25",
+    "instructor": "David Kim",
+    "views": 6789,
+    "level": "Beginner"
+  }
+]
+}
