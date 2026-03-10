@@ -9,7 +9,9 @@ function Cards() {
   const navigate = useNavigate();
 
   useEffect(() => {
-    fetch('http://localhost:3001/courses')
+    // Use environment-aware API URL
+    const API_URL = process.env.REACT_APP_API_URL || '/api';
+    fetch(`${API_URL}/courses`)
       .then((response) => {
         if (!response.ok) {
           throw new Error(`HTTP error! status: ${response.status}`);
